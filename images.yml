@@ -1,4 +1,4 @@
-"docker.1ms.run/jrottenberg/ffmpeg:9.0-nvidia2404": "crpi-toso81qaktj61it6.cn-shanghai.personal.cr.aliyuncs.com/kazanarinagi/ffmpeg:9.0-nvidia2404"
+"jrottenberg/ffmpeg:9.0-nvidia2404": "crpi-toso81qaktj61it6.cn-shanghai.personal.cr.aliyuncs.com/kazanarinagi/ffmpeg:9.0-nvidia2404"
 
 
 "quay.io/gpustack/runner:cuda13.0-sglang0.5.15.post1": "crpi-toso81qaktj61it6.cn-shanghai.personal.cr.aliyuncs.com/kazanarinagi/runner:cuda13.0-sglang0.5.15.post1"
